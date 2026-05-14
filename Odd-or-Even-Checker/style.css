@@ -1,0 +1,70 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #1a1a2e;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#event-place {
+  border-radius: 20px;
+  margin: 0 auto;
+  width: 90%;
+  max-width: 400px;
+  background-color: #16213e; /* slightly lighter navy */
+  border: 1px solid #0f3460;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* text color */
+h1,
+p {
+  color: #e0e0e0; /* soft white */
+}
+
+#event-answer {
+  font-size: 18px;
+  font-weight: 500;
+  background-color: rgba(155, 89, 182, 0.15);
+  color: #9b59b6;
+  padding: 12px;
+  color: transparent;
+  background-color: #0f3460;
+}
+
+input,
+button,
+#event-answer {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  margin-bottom: 12px;
+  font-family: "Poppins", sans-serif;
+  border-radius: 2rem;
+}
+
+input,
+button {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+#checkButton:hover {
+  background-color: #e94560;
+}
+
+input {
+  background-color: #16213e;
+  color: #ffffff;
+  border: 1px solid #0f3460;
+}
+
+button {
+  background-color: #0f3460;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
